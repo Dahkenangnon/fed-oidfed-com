@@ -1,8 +1,6 @@
 # fed-oidfed-com
 
-Reference implementation of OpenID Federation 1.0 — six federation topologies built on the [`@oidfed`](https://github.com/Dahkenangnon/oidfed) packages.
-
-This repository doubles as the **canonical integrator sample**: a reader can study any `src/` file and learn the correct way to compose `@oidfed/core`, `@oidfed/authority`, `@oidfed/leaf`, and `@oidfed/oidc` into a real federation. Every entity factory mirrors a counterpart in the upstream e2e test bed at [`oidfed/tests/e2e/`](https://github.com/Dahkenangnon/oidfed/tree/main/tests/e2e); files that mirror an upstream participant or helper carry a `@see` JSDoc tag pointing to it.
+> **Archived.** The federation demo has moved to the [OidFed monorepo](https://github.com/Dahkenangnon/oidfed). This repository uses an older SDK API. Use the [federation examples and integration guide](https://github.com/Dahkenangnon/oidfed/blob/a7d8127efb6a2cd565cbca297d33490ddab8eaff/examples/federation/README.md) for new integrations.
 
 ## Topologies
 
